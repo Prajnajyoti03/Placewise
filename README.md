@@ -49,6 +49,7 @@ The system provides separate student and administrator roles. Students can manag
 - JavaScript
 - HTML5
 - CSS3
+- vite
 - Axios
 - React Router
 
