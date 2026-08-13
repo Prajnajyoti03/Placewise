@@ -1,12 +1,21 @@
-Name,Registration_Number,CGPA,Backlogs
-Rahul Sharma,2201292001,8.5,0
-Ananya Das,2201292002,9.1,0
-Sourav Patnaik,2201292003,7.8,1
-Priya Mishra,2201292004,8.9,0
-Amit Kumar,2201292005,7.5,2
-Smita Jena,2201292006,7.7,1
-Raghav singh,2201292007,7.48,2
-Sweta Tiwari,2201292008,7.26,3
-Iyaan Srivastav,2201292009,7.04,3
-Ankit Kumar,2201292010,6.82,4
-Demo Student,student123,8.5,0
+Registration_Number,Name,CGPA,Backlogs
+student123,Demo Student,8.5,0
+23CSE001,Aarav Sharma,8.72,0
+23CSE002,Ananya Das,8.45,0
+23CSE003,Rohan Kumar,7.95,1
+23CSE004,Priya Singh,9.1,0
+23CSE005,Rahul Mishra,8.2,0
+23CSE006,Sneha Patnaik,8.85,0
+23CSE007,Aditya Nayak,7.6,1
+23CSE008,Ishita Roy,9.25,0
+23CSE009,Siddharth Das,8.05,0
+23CSE010,Neha Mohanty,8.68,0
+23CSE011,Vikash Behera,7.8,1
+23CSE012,Pooja Sahu,8.92,0
+23CSE013,Karan Patel,8.15,0
+23CSE014,Swati Rout,9.0,0
+23CSE015,Aman Verma,7.55,2
+23CSE016,Riya Jena,8.38,0
+23CSE017,Abhishek Das,8.75,0
+23CSE018,Simran Kaur,8.6,0
+23CSE019,Deepak Pradhan,7.9,1
